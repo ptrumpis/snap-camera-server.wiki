@@ -1,4 +1,4 @@
-# Upgrade from Version 2.x to newest 3.x
+## How to upgrade from Version 2.x to newest 3.x
 This article will cover how to upgrade your current Snap Camera Server to the latest v3 release.
 
 ## Getting started
