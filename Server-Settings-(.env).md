@@ -1,7 +1,7 @@
 ## Configuration Overview
 This article will explain the configuration options from your .env file
 
-### Application Configuration Overview
+### Application Configuration
 * RELAY_SERVER
 * ENABLE_WEB_SOURCE
 * ENABLE_CACHE_IMPORT
@@ -9,7 +9,7 @@ This article will explain the configuration options from your .env file
 * IGNORE_ALT_MEDIA
 * IGNORE_IMG_SEQUENCE
 
-### Docker Configuration Overview
+### Docker Configuration
 * MYSQL_USER
 * MYSQL_ROOT_PASSWORD
 * MYSQL_DATABASE
@@ -30,19 +30,23 @@ This article will explain the configuration options from your .env file
 The full URL to another Snap Camera Server (Jaku's public server by default). Leave blank to disable.
 
 #### ENABLE_WEB_SOURCE
-Enables `lens.snapchat.com` as source for your application search, but requires the signature patch to actually use them. Can be `TRUE` or `FALSE`.
+Enables `lens.snapchat.com` as source for your application search, but requires the signature patch to actually use them.
 
 You can get the patch here: https://ptrumpis.github.io/snap-camera-signature-patch/
 
+Can be `TRUE` or `FALSE`.
+
 #### ENABLE_CACHE_IMPORT
-Enables a special API to import Lenses from you local application cache. Can be `TRUE` or `FALSE`.
+Enables a special API to import Lenses from you local application cache.
 
 Importing Lenses will always work by placing your Lenses inside the `/import` folder and creating database entries manually.
 
 This option enables the easy way through: https://ptrumpis.github.io/snap-lens-cache-import/
 
+Can be `TRUE` or `FALSE`.
+
 #### MIRROR_SEARCH_RESULTS
-Turns the special back up mode on/off (off by default). Can be `TRUE` or `FALSE`.
+Turns the special back up mode on/off (off by default).
 
 Enabling this option will back up all lenses from your search results.
 
@@ -50,18 +54,25 @@ You can copy and paste in a creator link to back up all lenses of a specific cre
 
 This is good to run your own backup server but can grow your disk usage rapidly if you do alot of searches.
 
+Can be `TRUE` or `FALSE`.
+
 #### IGNORE_ALT_MEDIA
 Snap Lenses come with certain images and video files that are simply not required and will waste your disk space.
 
-This option is turned on by default and there is no reason to turn it off. It's provided for legacy reasons only. Can be `TRUE` or `FALSE`.
+This option is turned on by default and there is no reason to turn it off. It's provided for legacy reasons only.
+
+Can be `TRUE` or `FALSE`.
 
 #### IGNORE_IMG_SEQUENCE
 Similar to IGNORE_ALT_MEDIA.
 
-This option is turned on by default and there is no reason to turn it off. It's provided for legacy reasons only. Can be `TRUE` or `FALSE`.
+This option is turned on by default and there is no reason to turn it off. It's provided for legacy reasons only.
+
+Can be `TRUE` or `FALSE`.
 
 ### Docker Options
 Usually you shouldn't touch these options (don't ask me for help if you change them).
+
 They are useful if you are running other applications/servers and you need to change default ports for compatibility.
 
 #### MYSQL_USER
