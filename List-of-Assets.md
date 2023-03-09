@@ -1,3 +1,41 @@
+## About assets
+Snap Camera requires certain assets to display the various AR filters correctly. Normally these assets are downloaded dynamically from a remote server if they are needed for rendering.
+
+Some of these assets are pre-cached and located in the application subfolder:
+```
+Resources\PrecachedAssets.bundle
+```
+
+Since January 25, 2023 it is necessary to update these assets manually.
+
+If a required asset is missing, this is indicated by an error message in the log file. This log file is located in Windows at:
+```
+%USERPROFILE%\AppData\Local\Snap\Snap Camera\Log.txt
+```
+
+Example log entries if the asset `LEN-133268_3D_ANIMATION_ML_13_CHARS_CF` is missing:
+```
+Core: Asset download failed for id: LEN-133268_3D_ANIMATION_ML_13_CHARS_CF
+"Failed to get remote asset: LEN-133268_3D_ANIMATION_ML_13_CHARS_CF"
+Core: Failed to load prefab - LEN-133268_3D_ANIMATION_ML_13_CHARS_CF
+Core: Failed - ?odel not found
+```
+
+You can manually download missing files from my Proton Drive:
+* [Download Assets](https://drive.proton.me/urls/38M58FA964#AFfCqiNDITDd)
+
+You can also download all assets as zipped package if you want:
+* [Download Resources-Full.zip](https://drive.proton.me/urls/A4VT02QJGW#bBUqd7cMrXP6)
+
+Don't forget to place the files inside your application subfolder:
+```
+Resources\PrecachedAssets.bundle
+```
+
+If you want to have your own Proton Drive (Like Google Drive but more secure) you can create one here:
+* [Get 1GB free space with Proton Drive](https://pr.tn/ref/08JT5D2QC4V0)
+
+## List of Assets
 ```text
 001angry
 1174669_pet_segmentations_animated_deformation_rnd
