@@ -124,12 +124,12 @@ Docker port of your Adminer database manager.
 #### APP_LOCAL_PORT
 Local port of your Node.js application server.
 
-`5465` by default.
+`5645` by default.
 
 #### APP_DOCKER_PORT
 Docker port of your Node.js application server.
 
-`5465` by default.
+`5645` by default.
 
 #### NGINX_WWW_ROOT
 nginx web root directory inside your docker container.
