@@ -27,7 +27,11 @@ This article will explain the configuration options of your .env file
 ## Configuration Options
 ### Application Options
 #### RELAY_SERVER
-The full URL to another Snap Camera Server (Jaku's public server by default). Leave blank to disable.
+The full URL to another Snap Camera Server (Jaku's public server by default).
+
+This will be your main source for downloading Snap Lenses.
+
+Leave blank to disable.
 
 #### ENABLE_WEB_SOURCE
 Enables `lens.snapchat.com` as source for your application search, but requires the signature patch to actually use them.
