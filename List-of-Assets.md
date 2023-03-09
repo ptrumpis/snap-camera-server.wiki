@@ -6,6 +6,9 @@ Some of these assets are pre-cached and located in the application subfolder:
 Resources\PrecachedAssets.bundle
 ```
 
+![01-resources](https://user-images.githubusercontent.com/116500225/223890001-e5faea7d-39c5-4d0e-af1d-09faea39856b.PNG)
+
+
 Since January 25, 2023 it is necessary to update these assets manually.
 
 If a required asset is missing, this is indicated by an error message in the log file. This log file is located in Windows at:
