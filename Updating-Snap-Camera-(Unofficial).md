@@ -41,4 +41,4 @@ If some AR filters are not displayed correctly, you have to download additional 
 
 This wiki article will explain what assets are and how to download them.
 
-[Snap Camera Assets](https://github.com/ptrumpis/snap-camera-server/wiki/List-of-Assets)
+[Snap Camera Assets](https://github.com/ptrumpis/snap-camera-server/wiki/Snap-Camera-Assets)
