@@ -1,6 +1,11 @@
 ## About assets
-Snap Camera requires certain assets to display the various AR filters correctly. Normally these assets are downloaded dynamically from a remote server if they are needed for rendering.
+Snap Camera requires certain assets to display the various AR filters correctly.
 
+Normally these assets would be downloaded dynamically from a remote server if they are needed for rendering.
+
+Since January 25, 2023 it is necessary to update these assets manually.
+
+## PrecachedAssets.bundle
 Some of these assets are pre-cached and located in the application subfolder:
 ```
 Resources\PrecachedAssets.bundle
@@ -8,9 +13,7 @@ Resources\PrecachedAssets.bundle
 
 ![01-resources](https://user-images.githubusercontent.com/116500225/223890001-e5faea7d-39c5-4d0e-af1d-09faea39856b.PNG)
 
-
-Since January 25, 2023 it is necessary to update these assets manually.
-
+## Error Messages
 If a required asset is missing, this is indicated by an error message in the log file. This log file is located in Windows at:
 ```
 %USERPROFILE%\AppData\Local\Snap\Snap Camera\Log.txt
@@ -24,6 +27,7 @@ Core: Failed to load prefab - LEN-133268_3D_ANIMATION_ML_13_CHARS_CF
 Core: Failed - ?odel not found
 ```
 
+## Updating Assets
 You can manually download missing files from my Proton Drive:
 * [Download Assets](https://drive.proton.me/urls/38M58FA964#AFfCqiNDITDd)
 
