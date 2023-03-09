@@ -1,5 +1,5 @@
 ## Configuration Overview
-This article will explain the configuration options from your .env file
+This article will explain the configuration options of your .env file
 
 ### Application Configuration
 * RELAY_SERVER
