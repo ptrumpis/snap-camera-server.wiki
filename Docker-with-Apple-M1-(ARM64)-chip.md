@@ -1,4 +1,4 @@
-## Running Docker with Apple M1 M2 (ARM64) chip
+## Running Docker with Apple M1/M2 (ARM64) chip
 If you try to run `docker compose up` on an Apple computer with M1/M2 chip, you will probably get an error and you will have to manually update your _**docker-compose.yml**_ file.
 
 Add the entry `platform: linux/amd64` to each service inside the _**docker-compose.yml**_ file.
