@@ -28,19 +28,7 @@ Core: Failed - ?odel not found
 ```
 
 ## Updating Assets
-You can manually download missing files from my Proton Drive:
-* [Download Assets](https://drive.proton.me/urls/38M58FA964#AFfCqiNDITDd)
-
-You can also download all assets as zipped package if you want:
-* [Download Resources-Full.zip](https://drive.proton.me/urls/A4VT02QJGW#bBUqd7cMrXP6)
-
-Don't forget to place the files inside your application subfolder:
-```
-Resources\PrecachedAssets.bundle
-```
-
-If you want to have your own Proton Drive (Like Google Drive but more secure) you can create one here:
-* [Get 1GB free space with Proton Drive](https://pr.tn/ref/08JT5D2QC4V0)
+Comming soon...
 
 ## List of Assets
 ```text
