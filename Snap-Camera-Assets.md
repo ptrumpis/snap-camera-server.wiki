@@ -33,7 +33,7 @@ These assets can be downloaded from the official Snap servers. However, there ar
 I'm trying to automate the download process and somehow integrate it into future versions of Snap Camera Server. However, the development takes up a lot of my time. That's why I decided to open a private repository where I maintain these assets and make them available for download.
 
 You can automatically get access to these assets by supporting me for just $1 a month.
-* [Become a monthly GitHub Sponsor](https://github.com/sponsors/ptrumpis/)
+* [Become a monthly GitHub Sponsor ❤️](https://github.com/sponsors/ptrumpis/)
 
 You can also end the monthly support immediately after you have downloaded the assets.
 
