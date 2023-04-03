@@ -38,12 +38,12 @@ You can automatically get access to these assets by supporting me for just $1 a 
 You can also end the monthly support immediately after you have downloaded the assets.
 
 ## Sponsor Preview
-Download over 735 assets from the repository to resolve filter display problems.
+Download over 804 assets from the repository to resolve filter display problems.
 
 ![SnapCameraAsssetsRepo3](https://user-images.githubusercontent.com/116500225/224870577-2b5dbc15-76df-494b-af12-517a0ba042db.PNG)
 
 ## List of Assets
-List of all available assets (currently 735 in total)
+List of all available assets (currently 804 in total)
 
 ```text
 001angry
@@ -851,3 +851,5 @@ Teenager_ML_RND_616_PLT1_2
 Water_Segmentation
 Wet_Hair_India_ML_RND_179
 ```
+
+_Last updated on 2023-04-01_
