@@ -10,14 +10,13 @@ So let's just borrow some files from Lens Studio to do our unofficial update.
 
 ## How to update
 ### Download Lens Studio
-Start by downloading the latest Lens Studio application
-https://ar.snap.com/download
+* Start by downloading the latest Lens Studio application: https://ar.snap.com/download
 
 ![01-lensstudio](https://user-images.githubusercontent.com/116500225/223887720-8bb4565f-754e-41ae-8275-bc5116909433.png)
 
 ### Copying Files
 #### Snap Inc Directory
-Go to your installation directory, Snap Camera and Lens Studio are installed in the same parent directory by default.
+* Go to your installation directory, Snap Camera and Lens Studio are installed in the same parent directory by default.
 
 On Windows the location is:
 ```
@@ -27,12 +26,17 @@ On Windows the location is:
 ![02-application-folder](https://user-images.githubusercontent.com/116500225/223888110-35808933-7ac7-4c36-ab0c-4f1cd18d30c7.PNG)
 
 #### Lens Studio Directory
-Now select and copy the `CoreResources.bundle` folder from your Lens Studio installation
+* Now select and copy the `CoreResources.bundle` folder from your Lens Studio installation
 
 ![03-CoreResources bundle](https://user-images.githubusercontent.com/116500225/223888611-91081150-717d-48f5-ae0d-742a8c1b8973.png)
 
 #### Snap Camera Directory
-And paste the folder inside your Snap Camera installation, you can back up the original folder with an underscore
+* And paste the folder inside your Snap Camera installation.
+* Overwrite any existing files if necessary. Lens Studio files take precedence.
+
+You can back up the original folder by creating a copy with an underscore.
+
+You should end up with both the Snap Camera files and the Lens Studio files inside your `CoreResources.bundle` folder. 
 
 ![04-copy-files](https://user-images.githubusercontent.com/116500225/223888801-c70497b0-c3a2-40a0-a34b-8ad83f3d3564.PNG)
 
