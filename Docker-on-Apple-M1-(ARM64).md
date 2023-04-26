@@ -85,3 +85,10 @@ volumes:
     name: mysql-db
 ```
 _Example docker-compose.yml file for Snap Camera Server v3_
+
+### Info
+If your changes have no effect, try to run these commands:
+```
+docker compose down
+docker compose up --build
+```
