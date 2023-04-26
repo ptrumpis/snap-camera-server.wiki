@@ -1,7 +1,7 @@
 ## Running Docker with Apple M1/M2 (ARM64) chip
 If you try to run `docker compose up` on an Apple computer with M1/M2 chip, you will probably get an error and you will have to manually update your _**docker-compose.yml**_ file.
 
-Add the entry `platform: linux/amd64` to each service that produces an error inside the _**docker-compose.yml**_ file.
+Edit your _**docker-compose.yml**_ file and add the entry `platform: linux/amd64` to the MySQL service or any other service that produces an error.
 
 _docker-compose.yml_
 ```yml
@@ -21,7 +21,6 @@ services:
       - ./mysql:/docker-entrypoint-initdb.d:ro
 
   adminer:
-    platform: linux/amd64
     image: adminer
     environment:
       - ADMINER_DEFAULT_SERVER=mysql
@@ -32,7 +31,6 @@ services:
       - mysql
 
   webproxy:
-    platform: linux/amd64
     image: nginx
     environment:
       - WEBAPP_PORT=${APP_DOCKER_PORT}
@@ -55,7 +53,6 @@ services:
       - webapp
 
   webapp:
-    platform: linux/amd64
     build: .
     environment:
       - DB_HOST=mysql
