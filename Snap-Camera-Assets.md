@@ -14,9 +14,16 @@ Resources\PrecachedAssets.bundle
 ![01-resources](https://user-images.githubusercontent.com/116500225/223890001-e5faea7d-39c5-4d0e-af1d-09faea39856b.PNG)
 
 ## Error Messages
-If a required asset is missing, this is indicated by an error message in the log file. This log file is located in Windows at:
+If a required asset is missing, this is indicated by an error message in the log file.
+
+On Windows the log file is located at:
 ```
 %USERPROFILE%\AppData\Local\Snap\Snap Camera\Log.txt
+```
+
+On Mac OS the log file is located at:
+```
+/Users/{YOUR_USER_NAME}/Library/Preferences/Snap/Snap Camera/Log.txt
 ```
 
 Example log entries if the asset `LEN-133268_3D_ANIMATION_ML_13_CHARS_CF` is missing:
