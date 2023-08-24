@@ -39,7 +39,7 @@ Time in milliseconds before requests to the relay server will be dropped (1000 m
 
 This value will affect your search performance if a relay server is configured.
 
-6000 by default.
+`6000` by default.
 
 #### ENABLE_WEB_SOURCE
 Enables `lens.snapchat.com` as source for your application search, but requires the signature patch to actually use them.
