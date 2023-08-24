@@ -3,6 +3,7 @@ This article will explain the configuration options of your .env file
 
 ### Application Configuration
 * RELAY_SERVER
+* RELAY_TIMEOUT
 * ENABLE_WEB_SOURCE
 * ENABLE_CACHE_IMPORT
 * MIRROR_SEARCH_RESULTS
@@ -32,6 +33,13 @@ The full URL to another Snap Camera Server (Jaku's public server by default).
 This will be your main source for downloading Snap Lenses.
 
 Leave blank to disable.
+
+#### RELAY_TIMEOUT
+Time in milliseconds before requests to the relay server will be dropped (1000 milliseconds = 1 second).
+
+This value will affect your search performance if a relay server is configured.
+
+6000 by default.
 
 #### ENABLE_WEB_SOURCE
 Enables `lens.snapchat.com` as source for your application search, but requires the signature patch to actually use them.
@@ -154,6 +162,9 @@ Docker port of your nginx web server.
 
 # relay source for missing lenses, leave blank to disable
 RELAY_SERVER=https://snapchatreverse.jaku.tv
+
+# relay connection timeout in milliseconds
+RELAY_TIMEOUT=6000
 
 # https://github.com/ptrumpis/snap-camera-signature-patch
 # web source unlocks all lenses even those created after January 25, 2023
