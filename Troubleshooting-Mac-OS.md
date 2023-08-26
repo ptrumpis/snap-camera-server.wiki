@@ -99,7 +99,7 @@ If you want to enable the "*Anywhere*" option you can do so with one of the foll
 
 **Be aware that the "*Anywhere*" setting is global and not limited to Snap Camera.**
 
-Depending on your system version you will have to run command **a** or **b** (Try both of them).
+Depending on your system version you will have to run command **a** or **b** (try both of them).
 
 Run command **a.)**
 ```sh
@@ -131,7 +131,7 @@ If the app still won't open then write some hate mails to Apple for their incons
 #### Additional resources:
 If you are still having trouble or if you have any questions make sure to read these articles first.
 
-- [Extended Attributes](https://osxdaily.com/2018/05/03/view-remove-extended-attributes-file-mac/)
+- [Extended File Attributes](https://osxdaily.com/2018/05/03/view-remove-extended-attributes-file-mac/)
 - [How to manage OS X Gatekeeper from the command line](https://www.cnet.com/tech/computing/how-to-manage-os-x-gatekeeper-from-the-command-line/)
 - [Open a Mac app from an unidentified developer](https://support.apple.com/en-gb/guide/mac-help/mh40616/mac)
 - [If you can’t open an app on Mac](https://support.apple.com/en-gb/guide/mac-help/mchlp1519/mac)
