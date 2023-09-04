@@ -2,7 +2,7 @@
 
 There is a common error under Mac OS with apps modified or downloaded from the web.
 
-When trying to run such an app you will see an error poping up telling you something like:
+When trying to run such an app you will see an error popping up telling you something like:
 
 > The application "Snap Camera" can't be opened
 
