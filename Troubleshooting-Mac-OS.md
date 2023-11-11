@@ -33,11 +33,11 @@ First we have to make sure the binary file is executable.
 
 This can be done with the `chmod +x` command.
 
-The binary of Snap Camera is located at `/Applications/Snap Camera.app/Contents/Mac OS/Snap Camera`.
+The binary of Snap Camera is located at `/Applications/Snap Camera.app/Contents/MacOS/Snap Camera`.
 
 Run the command:
 ```sh
-chmod +x "/Applications/Snap Camera.app/Contents/Mac OS/Snap Camera"
+chmod +x "/Applications/Snap Camera.app/Contents/MacOS/Snap Camera"
 ```
 
 #### 2. Remove the Mac OS code signing
@@ -59,7 +59,7 @@ This can be another reason why the application won't open.
 
 You can check if there are any extended attributes on the binary with the `xattr` command e.g.:
 
-`xattr "/Applications/Snap Camera.app/Contents/Mac OS/Snap Camera"`
+`xattr "/Applications/Snap Camera.app/Contents/MacOS/Snap Camera"`
 
 We want to remove any extended file attributes of the entire app folder including all files recursively.
 
