@@ -55,7 +55,7 @@ Download assets from the repository to resolve filter display problems.
 ![SnapCameraAsssetsRepo3](https://user-images.githubusercontent.com/116500225/224870577-2b5dbc15-76df-494b-af12-517a0ba042db.PNG)
 
 ## List of Assets
-List of all available assets (currently 2243 in total)
+List of all available assets (currently 2293 in total)
 
 ```text
 001angry
@@ -219,6 +219,7 @@ List of all available assets (currently 2243 in total)
 20230607_smooth_transitions_group_2_base_step20000_ema
 20230609_fantasy_base_perceptual_fast_gan_step290000_ema
 3432-16-base
+35728_21071
 3850_base
 4232-848-base
 4232-conditional-base
@@ -271,6 +272,7 @@ ANIME_FULL_SCREEN_V2
 ANIME_FULL_SCREEN_V3
 ANIME_FULL_SCREEN_V4
 ARC-1647_Ooredoo_5G_SFX
+AUTO_GENERATED_Full_Screen_ML_04_instruct_pix2pix_v2_80s_anime_art__digital_anime_illustration_step300000_ema
 AUTO_GENERATED_Full_Screen_ML_V1_00_concepters_v3_d2_l2l_conditional_neon_step300000_ema
 AUTO_GENERATED_Full_Screen_ML_V1_00_instruct_pix2pix_v2_minecraft_computer_game_graphics_step300000_ema
 AUTO_GENERATED_Full_Screen_ML_V1_36_instruct_pix2pix_117_gta_v_step300000_ema
@@ -1697,6 +1699,7 @@ LENSCORE_SEGMENTATION_UNet-160V12_HAIR_AB_TEST
 LENSCORE_SIGNALL_GESTURE
 LENSCORE_SIGNALL_SIGN_RECOGNITION_APOLLO
 LENSCORE_SIGNALL_TARGETING
+LENSCORE_SWAGML_BUV_WARP_DEBUG
 LENSCORE_SWAGML_BUV_WARP_V1
 LENSCORE_SWAGML_BUV_WARP_V2
 LENSCORE_SWAGML_GENERATOR_DEV_V1
@@ -1713,6 +1716,7 @@ LENSCORE_WRISTTRACKING_3D_V1
 LER_5381_Dr_Evil_2022.prfb
 LER_5381_Dr_Evil_2022_2person_separate
 LER-12976
+LER-23851_trend_ncs_head_moving_2023_v2
 LER-26665_ncscmn_angry_cartoon_face_2023
 LER-26668_ncscmn_cry_cartoon_face_2023
 LER-26670_ncscmn_bias
@@ -1735,6 +1739,7 @@ LER-30678_mcu_energy_level_randomizer_2023_esl_ml
 LER-31153_ncs_wts_halloween_identity_quiz_2023_format_2_tap
 LER-31192_mcu_broken_heart_comics_2023_esl_ml
 LER-31243_mcu_aesthetic_choice_2023_cameos_ml
+LER-31418_ncsinnv_snot_2023
 LER-31657_ncsinnv_hoodie_hug_2023
 LER-31700_ncsinnv_talking_hugs_2023
 LER-31702_mcu_dual_camera_comics_2023
@@ -1907,12 +1912,14 @@ LER-34368_cat_esl_ml
 LER-34502_context_school_subject_esl_ml_15321
 LER-34504_context_70s_makeup_randomizer_esl_ml_2023
 LER-34506_clown_mode_est_ml_2023
+LER-34506_clown_mode_est_ml_2023_v2
 LER-34673_noodles_on_ears_esl_ml
 LER-34714_i_hate_broccoli_esl_ml_2023_20115
 LER-34719_did_you_say_coockies_pasta_candies_esl_ml_2023_20107
 LER-34719_did_you_say_coockies_pasta_candies_esl_ml_2023_20626
 LER-34850_slavic_girl_esl_ml_2024_20222
 LER-34855_vintage_photo_esl_ml_2024_20179
+LER-34860_context_year_book_school_esl_ml_2024
 LER-34899_stone_age_esl_ml_2024
 LER-34907_grandpa_esl_ml_2024
 LER-34911_beauty_bundle_esl_ml_2024_v1_20157
@@ -1925,6 +1932,7 @@ LER-34911_beauty_bundle_esl_ml_2024_v6_20183
 LER-34911_beauty_bundle_esl_ml_2024_v7_20141
 LER-34911_beauty_bundle_esl_ml_2024_v8_20050
 LER-34911_beauty_bundle_esl_ml_2024_v9_20290
+LER-34929_esl_ml_im_not_crying_ml_meme_2024
 LER-35020_4ml_randomiser_esl_ml
 LER-35020_4ml_randomiser_esl_ml_v01
 LER-35020_4ml_randomiser_esl_ml_v1
@@ -1941,6 +1949,8 @@ LER-35044_bundle_v17_esl_ml_2024_20003_v06
 LER-35044_bundle_v17_esl_ml_2024_20014_v07
 LER-35044_bundle_v17_esl_ml_2024_20020_v08
 LER-35044_bundle_v17_esl_ml_2024_20023_v10
+LER-35044_bundle_v17_esl_ml_2024_v01
+LER-35044_bundle_v17_esl_ml_2024_v03
 LER-35154_hard_day
 LER-35251_fruits_characters_esl_ml_2024
 LER-35358_ESL_ML_19666_3655_V9
@@ -1971,6 +1981,39 @@ LER-35489_ESL_ML_20362_3839_V2
 LER-35489_ESL_ML_20471_3879_V1
 LER-35489_ESL_ML_20584_3938_V10
 LER-35489_ESL_ML_20586_3936_V4
+LER-35724_red_carpet_troll_esl_ml_2024
+LER-35728_21071
+LER-35728_21071_v2
+LER-36069_bundle_v20_esl_ml_2023_v01
+LER-36069_bundle_v20_esl_ml_2023_v02
+LER-36069_bundle_v20_esl_ml_2023_v03
+LER-36069_bundle_v20_esl_ml_2023_v04
+LER-36069_bundle_v20_esl_ml_2023_v05
+LER-36069_bundle_v20_esl_ml_2023_v06
+LER-36069_bundle_v20_esl_ml_2023_v07
+LER-36069_bundle_v20_esl_ml_2023_v08
+LER-36069_bundle_v20_esl_ml_2023_v09
+LER-36069_bundle_v20_esl_ml_2023_v10
+LER-36069_ESL_ML_20064_3681_V2
+LER-36069_ESL_ML_20565_3925_V1
+LER-36069_ESL_ML_20613_3968_V5
+LER-36069_ESL_ML_20847_4075_V3
+LER-36069_ESL_ML_20868_4111_V6
+LER-36069_ESL_ML_20877_4085_V4
+LER-36069_ESL_ML_20926_4109_V7
+LER-36069_ESL_ML_20942_4128_V8
+LER-36210_ESL_ML_20317_3927_V6
+LER-36210_ESL_ML_20331_3832_V2
+LER-36210_ESL_ML_20659_3988_V3
+LER-36210_ESL_ML_20662_4150_V8
+LER-36210_ESL_ML_20663_4060_V9
+LER-36210_ESL_ML_20673_4034_V1
+LER-36210_ESL_ML_21020_4126_V4
+LER-36210_ESL_ML_21058_4132_V7
+LER-36210_ESL_ML_21073_4154_V5
+LER-36276_mob_wife_esl_ml_2024
+LER-36287_meme_kiss_stvalentine_day_esl_ml_2024
+LER-36458_20984
 LER-5381_dr_evil_1_person
 LER-5686_dolls_heart
 MAGIC_ERASER_CREATIVE_TOOL
@@ -2242,6 +2285,7 @@ RND-5089_ESL_ML_19240_3272_V9
 RND-5129_ESL_ML_15454_2182_V1
 RND-5129123_ESL_ML_15454_2182_V1
 RND-512923234_ESL_ML_15454_2182_V1
+RND-5287_hairy_character_3d_to_ml
 RND-5651_NailsSegmentation
 RND-5651_NailsSegmentation256
 RND-5651_NailsSegmentation320
@@ -2251,7 +2295,11 @@ RND-5651_NailsSegmentationNormals320
 RND-5651_NailsSegmentationNormalsABTest1
 RND-5651_NailsSegmentationNormalsABTest2
 RND-5716_christmas_goblin_3d_ml
+RND-5905_heart_bang_3d_ml
 RND-5928_ridiculous_nose_3d_ml
+RND-5930_unicorn_3d_ml
+RND-5950_heart_head_3d_ml
+RND-5950_heart_head_3d_ml_v2
 RND-650_STUNNING_LOOK_ML_AUTO_GENERATED_01
 RND-650_STUNNING_LOOK_ML_AUTO_GENERATED_02
 RND-650_STUNNING_LOOK_ML_AUTO_GENERATED_05
@@ -2290,6 +2338,8 @@ Skin_Retouch_ML_PLT2
 SL_120_download_model
 Smoky_Eyes_Makeup_India_ML_RND_198
 SNOWIFICATION_WINTER_SNOW
+Stable_Diffusion_Full_Screen_Retouch_v1
+Stable_Diffusion_Full_Screen_Retouch_v2
 Teenager_ML_RND_616_PLT1_1
 Teenager_ML_RND_616_PLT1_2
 test_111
@@ -2303,4 +2353,4 @@ Wet_Hair_India_ML_RND_179
 wwe_crown_jewels
 ```
 
-_Last updated on 2024-01-15_
+_Last updated on 2024-02-03_
