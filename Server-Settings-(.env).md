@@ -33,6 +33,11 @@ This backwards compatibility is available from version 3.2 to version 4.0 and wi
 * [NGINX_LOCAL_PORT](#nginx_local_port)
 * [NGINX_DOCKER_PORT](#nginx_docker_port)
 
+### [Default .env file >= v3.2](#default-env-file--v32)
+### [Default .env file <= v3.1](#default-env-file--v31)
+
+---
+
 ## Configuration Options
 
 ### Application Options
@@ -165,7 +170,55 @@ Docker port of your nginx web server.
 
 `80` by default.
 
-## default .env
+---
+
+## Default .env file >= v3.2
+```env
+###########################
+# Docker Configuration
+###########################
+MYSQL_USER=root
+MYSQL_ROOT_PASSWORD=123456
+MYSQL_DATABASE=snapcamera
+MYSQL_LOCAL_PORT=3306
+MYSQL_DOCKER_PORT=3306
+
+#https://github.com/vrana/adminer/tree/master/designs
+ADMINER_DESIGN=
+ADMINER_LOCAL_PORT=8080
+ADMINER_DOCKER_PORT=8080
+
+APP_LOCAL_PORT=5645
+APP_DOCKER_PORT=5645
+
+NGINX_WWW_ROOT=/var/www/snapcamera
+NGINX_LOCAL_PORT=80
+NGINX_DOCKER_PORT=80
+
+##############################################################
+# Changes below this line are not required and not recommended
+# Docker Compose will auto set everything correctly
+# These values are meant for standalone usage without Docker
+# Running inside a virtual machine for example
+##############################################################
+
+# values will be set by Docker if you run docker compose
+#DB_HOST=localhost
+#DB_PORT=3306
+#DB_NAME=snapcamera
+#DB_USER=root
+#DB_PASS=123456
+#PORT=5645
+#STORAGE_SERVER=http://studio-app.snapchat.com:80
+#STORAGE_PATH=/var/lib/snapcamera
+#IMPORT_DIR=import
+#MEDIA_DIR=snap-camera-media
+#MEDIA_DIR_ALT=snap-camera-media-alt
+```
+
+---
+
+## Default .env file <= v3.1
 ```env
 ###########################
 # Application Configuration
@@ -219,4 +272,24 @@ APP_DOCKER_PORT=5645
 NGINX_WWW_ROOT=/var/www/snapcamera
 NGINX_LOCAL_PORT=80
 NGINX_DOCKER_PORT=80
+
+##############################################################
+# Changes below this line are not required and not recommended
+# Docker Compose will auto set everything correctly
+# These values are meant for standalone usage without Docker
+# Running inside a virtual machine for example
+##############################################################
+
+# values will be set by Docker if you run docker compose
+#DB_HOST=localhost
+#DB_PORT=3306
+#DB_NAME=snapcamera
+#DB_USER=root
+#DB_PASS=123456
+#PORT=5645
+#STORAGE_SERVER=http://studio-app.snapchat.com:80
+#STORAGE_PATH=/var/lib/snapcamera
+#IMPORT_DIR=import
+#MEDIA_DIR=snap-camera-media
+#MEDIA_DIR_ALT=snap-camera-media-alt
 ```
