@@ -1,31 +1,40 @@
 ## Configuration Overview
 This article will explain the configuration options of your .env file
 
-### Application Configuration
-* RELAY_SERVER
-* RELAY_TIMEOUT
-* ENABLE_WEB_SOURCE
-* ENABLE_CACHE_IMPORT
-* MIRROR_SEARCH_RESULTS
-* IGNORE_ALT_MEDIA
-* IGNORE_IMG_SEQUENCE
+#### Important Changes in v3.2
+Since version 3.2 and higher, the application configuration is located in the config.yml file. In the future, please only use the config.yml file for application configuration values and the .env file for server and hosting configuration values.
 
-### Docker Configuration
-* MYSQL_USER
-* MYSQL_ROOT_PASSWORD
-* MYSQL_DATABASE
-* MYSQL_LOCAL_PORT
-* MYSQL_DOCKER_PORT
-* ADMINER_DESIGN
-* ADMINER_LOCAL_PORT
-* ADMINER_DOCKER_PORT
-* APP_LOCAL_PORT
-* APP_DOCKER_PORT
-* NGINX_WWW_ROOT
-* NGINX_LOCAL_PORT
-* NGINX_DOCKER_PORT
+#### Backwards compatibility
+For backwards compatibility reasons, application configuration values will continue to be read from the .env file if any have been configured there and these values are missing or commented out in the config.yml file. Values from the config.yml file always take precedence over values from the .env file.
+
+This backwards compatibility is available from version 3.2 to version 4.0 and will be deactivated thereafter.
+
+### [Application Configuration (server < v3.2 only)](#application-options)
+* [RELAY_SERVER](#relay_server)
+* [RELAY_TIMEOUT](#relay_timeout)
+* [ENABLE_WEB_SOURCE](#enable_web_source)
+* [ENABLE_CACHE_IMPORT](#enable_cache_import)
+* [MIRROR_SEARCH_RESULTS](#mirror_search_results)
+* [IGNORE_ALT_MEDIA](#ignore_alt_media)
+* [IGNORE_IMG_SEQUENCE](#ignore_img_sequence)
+
+### [Docker Configuration](#docker-options)
+* [MYSQL_USER](#mysql_user)
+* [MYSQL_ROOT_PASSWORD](#mysql_root_password)
+* [MYSQL_DATABASE](#mysql_database)
+* [MYSQL_LOCAL_PORT](#mysql_local_port)
+* [MYSQL_DOCKER_PORT](#mysql_docker_port)
+* [ADMINER_DESIGN](#adminer_design)
+* [ADMINER_LOCAL_PORT](#adminer_local_port)
+* [ADMINER_DOCKER_PORT](#adminer_docker_port)
+* [APP_LOCAL_PORT](#app_local_port)
+* [APP_DOCKER_PORT](#app_docker_port)
+* [NGINX_WWW_ROOT](#nginx_www_root)
+* [NGINX_LOCAL_PORT](#nginx_local_port)
+* [NGINX_DOCKER_PORT](#nginx_docker_port)
 
 ## Configuration Options
+
 ### Application Options
 #### RELAY_SERVER
 The full URL to another Snap Camera Server (Jaku's public server by default).
@@ -81,6 +90,8 @@ Similar to IGNORE_ALT_MEDIA.
 This option is turned on by default and there is no reason to turn it off. It's provided for legacy reasons only.
 
 Can be `TRUE` or `FALSE`.
+
+---
 
 ### Docker Options
 Usually you shouldn't touch these options (don't ask me for help if you change them).
