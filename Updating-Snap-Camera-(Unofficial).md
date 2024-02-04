@@ -41,7 +41,7 @@ You should end up with both the Snap Camera files and the Lens Studio files insi
 ![04-copy-files](https://user-images.githubusercontent.com/116500225/223888801-c70497b0-c3a2-40a0-a34b-8ad83f3d3564.PNG)
 
 ## Download Assets
-If some AR filters are not displayed correctly, you have to download additional assets.
+If some AR filters do not display correctly or load infinitely, you may need to download additional assets.
 
 This wiki article will explain what assets are and how to download them.
 
