@@ -10,3 +10,5 @@ However, on January 25, 2023, Snap Camera reached its end of life. This means th
 The decision to discontinue Snap Camera came as a surprise to many users who had come to rely on the app for adding fun and engaging filters to their videos. However, the move was not entirely unexpected, given that Snapchat had been investing heavily in its augmented reality (AR) technology and had been integrating its lenses directly into various platforms, including Instagram, TikTok, and Snapchat itself.
 
 **The goal of this project is to make Snap Camera fully functional again and to decentralize it.**
+
+https://github.com/snapcamera
