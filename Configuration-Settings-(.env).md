@@ -1,5 +1,5 @@
 ## Configuration Overview
-This article will explain the configuration options of your .env file
+This article will explain the configuration options of your .env file.
 
 #### Important Changes in v3.2
 Since version 3.2 and higher, the application configuration is located in the config.yml file. In the future, please only use the config.yml file for application configuration values and the .env file for server and hosting configuration values.
