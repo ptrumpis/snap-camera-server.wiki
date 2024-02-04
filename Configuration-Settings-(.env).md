@@ -33,8 +33,9 @@ This backwards compatibility is available from version 3.2 to version 4.0 and wi
 * [NGINX_LOCAL_PORT](#nginx_local_port)
 * [NGINX_DOCKER_PORT](#nginx_docker_port)
 
-### [Default .env file >= v3.2](#default-env-file--v32)
-### [Default .env file <= v3.1](#default-env-file--v31)
+
+### [Default .env file >= v3.2](#default-env-file--v32-1)
+### [Default .env file <= v3.1](#default-env-file--v31-1)
 
 ---
 
