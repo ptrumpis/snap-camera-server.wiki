@@ -193,7 +193,7 @@ Docker port of your nginx web server.
 ---
 
 ### Advanced Options
-You should not touch these options if you are using the default configuration instructions with `docker compose.`
+You should not touch these options if you are using the default configuration instructions with `docker compose.`  
 They are commented out because Docker automatically manages these options for you in the docker-compose.yml file.
 
 These values are intended for custom hosting solutions and represent the equivalent of Docker configuration.
