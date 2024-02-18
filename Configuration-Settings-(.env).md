@@ -2,7 +2,8 @@
 This article will explain the configuration options of your .env file.
 
 #### Important Changes in v3.2
-Since version 3.2 and higher, the application configuration is located in the config.yml file. In the future, please only use the config.yml file for application configuration values and the .env file for server and hosting configuration values.
+Since version 3.2 and higher, the application configuration is located in the config.yml file.  
+In the future, please only use the config.yml file for application configuration values and the .env file for server and hosting configuration values.
 
 #### Backwards compatibility
 For backwards compatibility reasons, application configuration values will continue to be read from the .env file if any have been configured there and these values are missing or commented out in the config.yml file. Values from the config.yml file always take precedence over values from the .env file.
@@ -33,6 +34,18 @@ This backwards compatibility is available from version 3.2 to version 4.0 and wi
 * [NGINX_LOCAL_PORT](#nginx_local_port)
 * [NGINX_DOCKER_PORT](#nginx_docker_port)
 
+### [Advanced Configuration (Custom Hosting)](#advanced-options)
+* [DB_HOST](#db_host)
+* [DB_PORT](#db_port)
+* [DB_NAME](#db_name)
+* [DB_USER](#db_user)
+* [DB_PASS](#db_pass)
+* [PORT](#port)
+* [STORAGE_SERVER](#storage_server)
+* [STORAGE_PATH](#storage_path)
+* [IMPORT_DIR](#import_dir)
+* [MEDIA_DIR](#media_dir)
+* [MEDIA_DIR_ALT](#media_dir_alt)
 
 ### [Default .env file >= v3.2](#default-env-file--v32-1)
 ### [Default .env file <= v3.1](#default-env-file--v31-1)
@@ -59,7 +72,8 @@ This value will affect your search performance if a relay server is configured.
 #### ENABLE_WEB_SOURCE
 Enables `lens.snapchat.com` as source for your application search, but requires the signature patch to actually use them.
 
-You can get the patch here: https://ptrumpis.github.io/snap-camera-signature-patch/
+You can get the patch here:  
+https://ptrumpis.github.io/snap-camera-signature-patch/
 
 Can be `TRUE` or `FALSE`.
 
@@ -68,7 +82,8 @@ Enables a special API to import Lenses from you local application cache.
 
 Importing Lenses will always work by placing your Lenses inside the `/import` folder and creating database entries manually.
 
-This option enables the easy way through: https://ptrumpis.github.io/snap-lens-cache-import/
+This option enables the easy way through:  
+https://ptrumpis.github.io/snap-lens-cache-import/
 
 Can be `TRUE` or `FALSE`.
 
@@ -77,7 +92,8 @@ Turns the special back up mode on/off (off by default).
 
 Enabling this option will back up all lenses from your search results.
 
-You can copy and paste in a creator link to back up all lenses of a specific creator. Or simply search for makeup to back up all makeup related lenses.
+You can copy and paste in a creator link to back up all lenses of a specific creator.  
+Or simply search for makeup to back up all makeup related lenses.
 
 This is good to run your own backup server but can grow your disk usage rapidly if you do alot of searches.
 
@@ -86,14 +102,16 @@ Can be `TRUE` or `FALSE`.
 #### IGNORE_ALT_MEDIA
 Snap Lenses come with certain images and video files that are simply not required and will waste your disk space.
 
-This option is turned on by default and there is no reason to turn it off. It's provided for legacy reasons only.
+This option is turned on by default and there is no reason to turn it off.  
+It's provided for legacy reasons only.
 
 Can be `TRUE` or `FALSE`.
 
 #### IGNORE_IMG_SEQUENCE
 Similar to IGNORE_ALT_MEDIA.
 
-This option is turned on by default and there is no reason to turn it off. It's provided for legacy reasons only.
+This option is turned on by default and there is no reason to turn it off.  
+It's provided for legacy reasons only.
 
 Can be `TRUE` or `FALSE`.
 
@@ -134,7 +152,8 @@ Allows you to change the default design of your database manager (Adminer).
 
 Try `dracula` for a dark design.
 
-You can find different designs at: https://github.com/vrana/adminer/tree/master/designs
+You can find different designs at:  
+https://github.com/vrana/adminer/tree/master/designs
 
 #### ADMINER_LOCAL_PORT
 Local port of your Adminer database manager.
@@ -170,6 +189,77 @@ Local port of your nginx web server.
 Docker port of your nginx web server.
 
 `80` by default.
+
+---
+
+### Advanced Options
+You should not touch these options if you are using the default configuration instructions with `docker compose.`
+They are commented out because Docker automatically manages these options for you in the docker-compose.yml file.
+
+These values are intended for custom hosting solutions and represent the equivalent of Docker configuration.
+
+#### DB_HOST
+IP or Hostname of the database (MySQL) server.
+
+`localhost` by default.
+
+#### DB_PORT
+Port of the database (MySQL) server.
+`3306` by default.
+
+#### DB_NAME
+Name of the database (MySQL) server.
+
+`snapcamera` by default.
+
+#### DB_USER
+Username of the database (MySQL) server.
+
+`root` by default.
+
+#### DB_PASS
+Password of the database (MySQL) server.
+
+`123456` by default.
+
+#### PORT
+Port of the Node.js application server.  
+This is the actual Snap Camera Server.
+
+`5645` by default.
+
+#### STORAGE_SERVER
+Full URL of the storage emulation server that will serve all the lens and image files.  
+This is done by the nginx web server.
+
+`http://studio-app.snapchat.com:80` by default.
+
+#### STORAGE_PATH
+Local server base path to store all lens and image files.  
+The storage server will serve all files from this location.
+
+`/var/lib/snapcamera` by default.
+
+#### IMPORT_DIR
+Directory for importing cached lenses and custom uploads.  
+The content of this directory will be available through the storage server URL.  
+(e.g. http://studio-app.snapchat.com:80/import/)
+
+`import` by default.
+
+#### MEDIA_DIR
+Directory with default media files.  
+The content of this directory will be available through the storage server URL.  
+(e.g. http://studio-app.snapchat.com:80/snap-camera-media/)
+
+`snap-camera-media` by default.
+
+#### MEDIA_DIR_ALT
+Directory with alternative default media files.  
+The content of this directory will be available through the storage server URL.  
+(e.g. http://studio-app.snapchat.com:80/snap-camera-media-alt/)
+
+`snap-camera-media-alt` by default.
 
 ---
 
