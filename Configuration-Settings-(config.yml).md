@@ -1,6 +1,6 @@
 -- Still in Progress --
 
-### Important Note for v3.2.x users
+## Important Note for v3.2.x users
 Since v3.2 config.yml app settings will take precedence over .env application settings.  
 Application .env settings will be dropped with the upcoming v4.0 release.
 
