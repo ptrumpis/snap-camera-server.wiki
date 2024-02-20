@@ -1,4 +1,4 @@
-# Important Note: Issue fixed with v3.2
+## Important Note: Issue fixed with v3.2
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!  
 
 ### This issue has been fixed with server version 3.2.0 and above.
