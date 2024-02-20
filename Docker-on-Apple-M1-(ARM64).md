@@ -1,7 +1,13 @@
-## Important Note (Issue fixed with v3.2)
-**This issue has been fixed with server version 3.2 and above.**
+# Important Note: Issue fixed with v3.2
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!  
 
-**Use the following instructions with server version 3.1.x and below only.**
+### This issue has been fixed with server version 3.2.0 and above.
+
+### Use the following instructions with server version 3.1.x and below only.
+
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!  
+
+---
 
 ## Running Docker with Apple M1/M2 (ARM64) chip
 If you try to run `docker compose up` on an Apple computer with M1/M2 chip, you will probably get an error and you will have to manually update your _**docker-compose.yml**_ file.
