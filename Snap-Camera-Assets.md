@@ -55,7 +55,7 @@ Download assets from the repository to resolve filter display problems.
 ![SnapCameraAsssetsRepo3](https://user-images.githubusercontent.com/116500225/224870577-2b5dbc15-76df-494b-af12-517a0ba042db.PNG)
 
 ## List of Assets
-List of all available assets (currently 2406 in total)
+List of all available assets (currently 2421 in total)
 
 ```text
 001angry
@@ -240,6 +240,8 @@ List of all available assets (currently 2406 in total)
 61006792747_american_eagle_face_swap
 61452171553_Faceswap_real_madrid_cristiano
 7522_snapfusion_on_device
+7522_snapfusion_on_device_unet_npu
+7522_snapfusion_on_device_unet_safety_npu
 8136-865-base
 8136-conditional-base
 8294-conditional-base
@@ -1749,6 +1751,7 @@ LENSCORE_SWAGML_BUV_WARP_DEBUG
 LENSCORE_SWAGML_BUV_WARP_PROD
 LENSCORE_SWAGML_BUV_WARP_V1
 LENSCORE_SWAGML_BUV_WARP_V2
+LENSCORE_SWAGML_GENERATOR_AB
 LENSCORE_SWAGML_GENERATOR_DEV_V1
 LENSCORE_SWAGML_GENERATOR_DEV_V2
 LENSCORE_SWAGML_GENERATOR_PROD
@@ -2089,6 +2092,7 @@ LER-37759_builder_2024_combined
 LER-37759_builder_2024_ml1
 LER-37759_builder_2024_ml2
 LER-37875_esl_ml_art_randomizer_2024
+LER-37963_ncsinnv_new_puking_rainbow_2024
 LER-37975_ncsinnv_new_coachella_wreath_2024
 LER-38273_esl_ml_frog_in_the_swamp
 LER-38510_holiday_2024_easter_bunny_picker_ears
@@ -2417,8 +2421,14 @@ RND-7269_Retouch_Conditional_Remote2
 RND-745_beauty_red
 RND-7451_Holographic_Photorealism_Live_v1
 RND-7451_Holographic_Photorealism_Live_v2
+RND-7451_Holographic_Photorealism_Live_v3
+RND-7451_Holographic_Photorealism_Live_v4
 RND-761_fallback
+RND-7703_unet64ed2d
 RND-7832_pencil_lip_3d_to_ml
+RND-7832_pencil_lip_3d_to_ml_v2
+RND-7940_bunny_mimi_3d_to_ml_picker_ears_only
+RND-7940_bunny_mimi_3d_to_ml_white_ears_only
 RND-802_fashion_senior_v1
 RND-802_fashion_senior_v2
 RND-802_fashion_senior_v3
@@ -2431,6 +2441,11 @@ RND-897_stunning_beard_ml_easy_lens_v2
 RND-908_dark_look_easy_lens
 RND-913_thin_eyebrows_ml_easy_lens
 RND-918_fresh_look_ml_easy_lens
+RND-918_fresh_look_ml_easy_lens_ab_v1
+RND-918_fresh_look_ml_easy_lens_ab_v2
+RND-918_fresh_look_ml_easy_lens_ab_v3
+RND-918_fresh_look_ml_easy_lens_ab_v4
+RND-918_fresh_look_ml_easy_lens_ab_v5
 RND-923_summer_kiss_ml_easy_lens
 RND-928_funny_smile_ml_easy_lens
 RND-933_dead_inside_ml_easy_lens_v1
@@ -2466,4 +2481,4 @@ Wet_Hair_India_ML_RND_179
 wwe_crown_jewels
 ```
 
-_Last updated on 2024-04-15_
+_Last updated on 2024-05-01_
