@@ -55,7 +55,7 @@ Download assets from the repository to resolve filter display problems.
 ![SnapCameraAsssetsRepo3](https://user-images.githubusercontent.com/116500225/224870577-2b5dbc15-76df-494b-af12-517a0ba042db.PNG)
 
 ## List of Assets
-List of all available assets (currently 31331 in total)
+List of all available assets (currently 3133 in total)
 
 ```text
 001angry
