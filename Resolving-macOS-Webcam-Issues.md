@@ -53,3 +53,4 @@ Still no luck with your webcam? Make sure to read the helpful link below.
 - [If you can't use your camera or video output device after updating to macOS Sonoma 14.1](https://support.apple.com/en-us/108387)
 - [Mac Camera Not Working after Sequoia Update? 11 Quick Fixes](https://www.drbuho.com/how-to/fix-mac-camera-not-working)
 - [How to Fix Camera Not Working in macOS Sonoma](https://www.macobserver.com/tips/how-to/webcam-not-working-macos/)
+- [Enabling DAL plugins on macOS](https://www.nilsstreedain.com/blog/2021/09/21/enabling-dal-plugins-on-macos/)
