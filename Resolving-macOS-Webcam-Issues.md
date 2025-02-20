@@ -43,6 +43,15 @@ Steps 1 and 2 require a restart in recovery mode. These two steps can also be co
 3. Click `App Restrictions` and ensure the `Allow Camera` option is toggled on.
 4. Return to the Screen Time menu and click App Limits. If you need to use your camera with an app in the list, make sure the app is off or not selected.
 
+## 5. Restart Camera-Related Processes
+1. Open a new Terminal (`Finder > Applications > Utilities > Terminal`).
+2. Enter the first command: 
+   - `sudo killall VDCAssistant AppleCameraAssistant appleh13camerad`
+3. Press Enter/Return.
+4. Enter the second command: 
+   - `sudo launchctl kickstart -k system/com.apple.appleh13camerad`
+5. Press Enter/Return.
+
 ***
 
 Still no luck with your webcam? Make sure to read the helpful link below.
