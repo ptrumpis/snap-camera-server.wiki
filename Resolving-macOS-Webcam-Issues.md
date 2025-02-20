@@ -1,9 +1,7 @@
 ## Snap Camera running but webcam not working?
 So you managed to get Snap Camera working, but now your webcam is not showing as a source or is showing a blank/yellow screen?
 
-The following steps will help you get the problem under control. After each step you can test whether your webcam is working as expected.
-
-This will help you in the future to know exactly what the problem was.
+The following steps will help you get the problem under control. After each step you can test whether your webcam is working as expected. This will help you in the future to know exactly what the problem was.
 
 Steps 1 and 2 require a restart in recovery mode. These two steps can also be combined by running the terminal commands one after the other.
 
