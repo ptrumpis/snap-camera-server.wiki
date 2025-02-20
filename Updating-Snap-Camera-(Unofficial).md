@@ -9,8 +9,8 @@ About Lens Studio
 So let's just borrow some files from Lens Studio to do our unofficial update.
 
 ## How to update
-### Download Lens Studio
-* Start by downloading the latest Lens Studio application: https://ar.snap.com/download
+### Download Lens Studio 4.xx
+* Start by downloading the latest 4.xx Lens Studio application: https://ar.snap.com/download
 
 ![01-lensstudio](https://user-images.githubusercontent.com/116500225/223887720-8bb4565f-754e-41ae-8275-bc5116909433.png)
 
