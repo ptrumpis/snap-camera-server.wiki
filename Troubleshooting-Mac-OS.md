@@ -1,3 +1,8 @@
+## Fixing Webcam Issues
+If you are having webcam issues please read:
+
+[Resolving Webcam issues under macOS](https://github.com/ptrumpis/snap-camera-server/wiki/Resolving-Webcam-issues-under-macOS)
+
 ## Error: "Snap Camera" can't be opened
 
 There is a common error under Mac OS with apps modified or downloaded from the web.
