@@ -12,8 +12,10 @@ Steps 1 and 2 require a restart in recovery mode. These two steps can also be co
 2. Click the Options button, then click Continue.
 3. From the Utilities menu, choose Terminal.
 4. Enter this command:
-   - `system-override legacy-camera-plugins-without-sw-camera-indication=on`
-   - _(If you receive the error message: `command not found` you will have to [Turn off FileVault on Mac](https://support.apple.com/guide/mac-help/mchlp2560/14.0/mac/14.0))_
+   ```sh
+   system-override legacy-camera-plugins-without-sw-camera-indication=on
+   ```
+   If you receive the error message: `command not found` you will have to [Turn off FileVault on Mac](https://support.apple.com/guide/mac-help/mchlp2560/14.0/mac/14.0) first.
 5. Press Enter/Return.
    - Depending on your system configuration, you might be prompted to complete additional steps.
 6. Quit Terminal.
@@ -25,20 +27,20 @@ Steps 1 and 2 require a restart in recovery mode. These two steps can also be co
 2. Click the Options button, then click Continue.
 3. From the Utilities menu, choose Terminal.
 4. Enter this command:
-   - `csrutil enable --without fs`
+   ```sh
+   csrutil enable --without fs
+    ```
 5. Press Enter/Return.
 6. Quit Terminal.
 7. Reboot your Mac
    - (From the Apple menu, choose Restart)
 
 ## 3. Check App Permissions Settings
-
 1. Click the Apple menu and select `System Settings > Privacy & Security`.
 2. Click `Camera` in the right menu and you will find the applications that have access to the camera.
 3. Toggle on the applications you're using to have access to your camera.
 
 ## 4. Check Screen Time Settings
-
 1. Click the Apple menu and select `System Settings`
 2. Click `Screen Time > Content & Privacy`.
 3. Click `App Restrictions` and ensure the `Allow Camera` option is toggled on.
@@ -46,11 +48,15 @@ Steps 1 and 2 require a restart in recovery mode. These two steps can also be co
 
 ## 5. Restart Camera-Related Processes
 1. Open a new Terminal (`Finder > Applications > Utilities > Terminal`).
-2. Enter the first command: 
-   - `sudo killall VDCAssistant AppleCameraAssistant appleh13camerad`
+2. Enter the first command:
+   ```sh
+   sudo killall VDCAssistant AppleCameraAssistant appleh13camerad
+   ```
 3. Press Enter/Return.
-4. Enter the second command: 
-   - `sudo launchctl kickstart -k system/com.apple.appleh13camerad`
+4. Enter the second command:
+   ```sh
+   sudo launchctl kickstart -k system/com.apple.appleh13camerad
+   ```
 5. Press Enter/Return.
 
 ***
