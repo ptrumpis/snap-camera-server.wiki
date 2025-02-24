@@ -13,6 +13,7 @@ Steps 1 and 2 require a restart in recovery mode. These two steps can also be co
 3. From the Utilities menu, choose Terminal.
 4. Enter this command:
    - `system-override legacy-camera-plugins-without-sw-camera-indication=on`
+   - _(If you receive the error message: `command not found` you will have to [Turn off FileVault on Mac](https://support.apple.com/guide/mac-help/mchlp2560/14.0/mac/14.0))_
 5. Press Enter/Return.
    - Depending on your system configuration, you might be prompted to complete additional steps.
 6. Quit Terminal.
