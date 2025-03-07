@@ -10,29 +10,16 @@ For backwards compatibility reasons, application configuration values will conti
 
 This backwards compatibility is available from version 3.2 to version 4.0 and will be deactivated thereafter.
 
-### [Application Configuration (server < v3.2 only)](#application-options)
-* [RELAY_SERVER](#relay_server)
-* [RELAY_TIMEOUT](#relay_timeout)
-* [ENABLE_WEB_SOURCE](#enable_web_source)
-* [ENABLE_CACHE_IMPORT](#enable_cache_import)
-* [MIRROR_SEARCH_RESULTS](#mirror_search_results)
-* [IGNORE_ALT_MEDIA](#ignore_alt_media)
-* [IGNORE_IMG_SEQUENCE](#ignore_img_sequence)
-
 ### [Docker Configuration](#docker-options)
 * [MYSQL_USER](#mysql_user)
 * [MYSQL_ROOT_PASSWORD](#mysql_root_password)
 * [MYSQL_DATABASE](#mysql_database)
 * [MYSQL_LOCAL_PORT](#mysql_local_port)
-* [MYSQL_DOCKER_PORT](#mysql_docker_port)
 * [ADMINER_DESIGN](#adminer_design)
 * [ADMINER_LOCAL_PORT](#adminer_local_port)
-* [ADMINER_DOCKER_PORT](#adminer_docker_port)
 * [APP_LOCAL_PORT](#app_local_port)
-* [APP_DOCKER_PORT](#app_docker_port)
 * [NGINX_WWW_ROOT](#nginx_www_root)
 * [NGINX_LOCAL_PORT](#nginx_local_port)
-* [NGINX_DOCKER_PORT](#nginx_docker_port)
 
 ### [Advanced Configuration (Custom Hosting)](#advanced-options)
 * [DB_HOST](#db_host)
@@ -53,69 +40,6 @@ This backwards compatibility is available from version 3.2 to version 4.0 and wi
 ---
 
 ## Configuration Options
-
-### Application Options
-#### RELAY_SERVER
-The full URL to another Snap Camera Server (Jaku's public server by default).
-
-This will be your main source for downloading Snap Lenses.
-
-Leave blank to disable.
-
-#### RELAY_TIMEOUT
-Time in milliseconds before requests to the relay server will be dropped (1000 milliseconds = 1 second).
-
-This value will affect your search performance if a relay server is configured.
-
-`6000` by default.
-
-#### ENABLE_WEB_SOURCE
-Enables `lens.snapchat.com` as source for your application search, but requires the signature patch to actually use them.
-
-You can get the patch here:  
-https://ptrumpis.github.io/snap-camera-signature-patch/
-
-Can be `TRUE` or `FALSE`.
-
-#### ENABLE_CACHE_IMPORT
-Enables a special API to import Lenses from you local application cache.
-
-Importing Lenses will always work by placing your Lenses inside the `/import` folder and creating database entries manually.
-
-This option enables the easy way through:  
-https://ptrumpis.github.io/snap-lens-cache-import/
-
-Can be `TRUE` or `FALSE`.
-
-#### MIRROR_SEARCH_RESULTS
-Turns the special back up mode on/off (off by default).
-
-Enabling this option will back up all lenses from your search results.
-
-You can copy and paste in a creator link to back up all lenses of a specific creator.  
-Or simply search for makeup to back up all makeup related lenses.
-
-This is good to run your own backup server but can grow your disk usage rapidly if you do alot of searches.
-
-Can be `TRUE` or `FALSE`.
-
-#### IGNORE_ALT_MEDIA
-Snap Lenses come with certain images and video files that are simply not required and will waste your disk space.
-
-This option is turned on by default and there is no reason to turn it off.  
-It's provided for legacy reasons only.
-
-Can be `TRUE` or `FALSE`.
-
-#### IGNORE_IMG_SEQUENCE
-Similar to IGNORE_ALT_MEDIA.
-
-This option is turned on by default and there is no reason to turn it off.  
-It's provided for legacy reasons only.
-
-Can be `TRUE` or `FALSE`.
-
----
 
 ### Docker Options
 Usually you shouldn't touch these options (don't ask me for help if you change them).
@@ -142,11 +66,6 @@ Local port of your local MySQL Server.
 
 `3306` by default.
 
-#### MYSQL_DOCKER_PORT
-Docker port of your local MySQL Server.
-
-`3306` by default.
-
 #### ADMINER_DESIGN
 Allows you to change the default design of your database manager (Adminer).
 
@@ -160,18 +79,8 @@ Local port of your Adminer database manager.
 
 `8080` by default.
 
-#### ADMINER_DOCKER_PORT
-Docker port of your Adminer database manager.
-
-`8080` by default.
-
 #### APP_LOCAL_PORT
 Local port of your Node.js application server.
-
-`5645` by default.
-
-#### APP_DOCKER_PORT
-Docker port of your Node.js application server.
 
 `5645` by default.
 
@@ -182,11 +91,6 @@ nginx web root directory inside your docker container.
 
 #### NGINX_LOCAL_PORT
 Local port of your nginx web server.
-
-`80` by default.
-
-#### NGINX_DOCKER_PORT
-Docker port of your nginx web server.
 
 `80` by default.
 
