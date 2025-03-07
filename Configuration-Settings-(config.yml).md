@@ -1,8 +1,243 @@
--- Still in Progress --
-
 ## Important Note for v3.2.x users
 Since v3.2 config.yml app settings will take precedence over .env application settings.  
 Application .env settings will be dropped with the upcoming v4.0 release.
+
+## Default config.yml file >=v3.3.2
+```yaml
+# config.yml v3.3
+# you can now backup or share this file with your friends without revealing credentials
+
+# application configuration
+app:
+  relay:
+    # relay server url and connection timeout in milliseconds
+    # comment server line out to disable relay
+    server: https://snapchatreverse.jaku.tv
+    timeout: 6000
+
+  flag:
+    # https://github.com/ptrumpis/snap-camera-signature-patch
+    # web lens toggle
+    # unlocks all lenses even those created after January 25, 2023
+    # requires a patched binary with disabled signature checks
+    enable_web_source: true
+
+    # https://github.com/ptrumpis/snap-camera-signature-patch
+    # custom lens toggle
+    # unlocks access to customized lenses
+    # requires a patched binary with disabled signature checks
+    enable_custom_source: true
+
+    # https://github.com/ptrumpis/snap-lens-cache-import
+    # enable import of cached application lenses through special api
+    # if you run a public server, you should set this to 'false'
+    # otherwise anyone can upload files to your server
+    enable_cache_import: true
+
+    # https://github.com/ptrumpis/snap-lens-cache-import
+    # enable import of customized/modiefed lenses through special api
+    # if you run a public server, you should set this to 'false'
+    # otherwise anyone can upload files to your server
+    enable_custom_import: true
+
+    # mirrors and downloads all your search results
+    # comes with increased disk space usage
+    # but helps to back up lenses in case they disappear
+    mirror_search_results: false
+
+    # ignore alternative media download
+    # turning it on has no downside and saves alot of disk space
+    # IGNORE_ALT_MEDIA takes precedence over IGNORE_IMG_SEQUENCE
+    ignore_alt_media: true
+    ignore_img_sequence: true
+
+# media configuration
+media:
+  # show placeholder images to distinguish missing media files from broken links
+  placeholder:
+    thumbnail: false
+    snapcode: false
+    icon: false
+
+# import configuration
+import:
+  # allow cache import and custom import to overwrite existing lenses
+  allow_overwrite: true
+
+  # store imported lenses as .zip archive or use original .lns format
+  # if you run a public server, you should set this to 'true'
+  # otherwise uploaded files will not be validated
+  zip_archive: true
+
+# search configuration
+search:
+  # web search connection timeout in milliseconds
+  timeout: 9000
+
+  # caching is required to activate web lenses within search results
+  # web caching requires 'app.flag.enable_web_source' to be 'true'
+  web_cache:
+    # standard time to live in seconds
+    # web search results will expire after this time
+    # 0 = infinity (memory usage will grow)
+    ttl: 1800
+
+    # time in seconds to check all data and delete expired search results
+    check: 600
+
+  # creator base url for displaying all lenses of a single creator
+  # this feature requires 'app.flag.enable_web_source' to be 'true'
+  creator_url: https://lensstudio.snapchat.com/creator/
+
+  # supported lens share urls
+  # this feature requires 'app.flag.enable_web_source' to be 'true'
+  # paste an url and strip/remove any other non static http parameters
+  # - mark/replace the 32 character lens identifier with {UUID}
+  share_urls:
+    - https://lens.snapchat.com/{UUID}
+    - https://www.snapchat.com/lens/{UUID}
+    - https://www.snapchat.com/unlock/?uuid={UUID}
+
+# storage configuration
+storage:
+  # urls to be served from local storage
+  # you can add or remove urls
+  # update is required if relay server changes
+  urls:
+    - https://app.snapchat.com
+    - https://bolt-gcdn.sc-cdn.net
+    - https://community-lens.storage.googleapis.com
+    - https://lens-preview-storage.storage.googleapis.com
+    - https://lens-storage.storage.googleapis.com
+    - https://snapcodes.storage.googleapis.com
+    - https://storage.googleapis.com
+    - https://s3.amazonaws.com
+    - https://snap-storage.jaku.tv
+    - https://snapchatreverse.jaku.tv
+```
+
+---
+
+<details>
+<summary>Show default config.yml file v3.3.0</summary>
+
+## Default config.yml file v3.3.0
+```yaml
+# config.yml v3.3
+# you can now backup or share this file with your friends without revealing credentials
+
+# application configuration
+app:
+  relay:
+    # relay server url and connection timeout in milliseconds
+    # comment server line out to disable relay
+    server: https://snapchatreverse.jaku.tv
+    timeout: 6000
+
+  flag:
+    # https://github.com/ptrumpis/snap-camera-signature-patch
+    # web lens toggle
+    # unlocks all lenses even those created after January 25, 2023
+    # requires a patched binary with disabled signature checks
+    enable_web_source: true
+
+    # https://github.com/ptrumpis/snap-camera-signature-patch
+    # custom lens toggle
+    # unlocks access to customized lenses
+    # requires a patched binary with disabled signature checks
+    enable_custom_source: true
+
+    # https://github.com/ptrumpis/snap-lens-cache-import
+    # enable import of cached application lenses through special api
+    # if you run a public server, you should set this to 'false'
+    # otherwise anyone can upload files to your server
+    enable_cache_import: true
+
+    # https://github.com/ptrumpis/snap-lens-cache-import
+    # enable import of customized/modiefed lenses through special api
+    # if you run a public server, you should set this to 'false'
+    # otherwise anyone can upload files to your server
+    enable_custom_import: true
+
+    # mirrors and downloads all your search results
+    # comes with increased disk space usage
+    # but helps to back up lenses in case they disappear
+    mirror_search_results: false
+
+    # ignore alternative media download
+    # turning it on has no downside and saves alot of disk space
+    # IGNORE_ALT_MEDIA takes precedence over IGNORE_IMG_SEQUENCE
+    ignore_alt_media: true
+    ignore_img_sequence: true
+
+# media configuration
+media:
+  # show placeholder images to distinguish missing media files from broken links
+  placeholder:
+    thumbnail: false
+    snapcode: false
+    icon: false
+
+# import configuration
+import:
+  # allow cache import and custom import to overwrite existing lenses
+  allow_overwrite: true
+
+  # store imported lenses as .zip archive or use original .lns format
+  # if you run a public server, you should set this to 'true'
+  # otherwise uploaded files will not be validated
+  zip_archive: true
+
+# search configuration
+search:
+  # caching is required to activate web lenses within search results
+  # web caching requires 'app.flag.enable_web_source' to be 'true'
+  web_cache:
+    # standard time to live in seconds
+    # web search results will expire after this time
+    # 0 = infinity (memory usage will grow)
+    ttl: 1800
+
+    # time in seconds to check all data and delete expired search results
+    check: 600
+
+  # creator base url for displaying all lenses of a single creator
+  # this feature requires 'app.flag.enable_web_source' to be 'true'
+  creator_url: https://lensstudio.snapchat.com/creator/
+
+  # supported lens share urls
+  # this feature requires 'app.flag.enable_web_source' to be 'true'
+  # paste an url and strip/remove any other non static http parameters
+  # - mark/replace the 32 character lens identifier with {UUID}
+  share_urls:
+    - https://lens.snapchat.com/{UUID}
+    - https://www.snapchat.com/lens/{UUID}
+    - https://www.snapchat.com/unlock/?uuid={UUID}
+
+# storage configuration
+storage:
+  # urls to be served from local storage
+  # you can add or remove urls
+  # update is required if relay server changes
+  urls:
+    - https://app.snapchat.com
+    - https://bolt-gcdn.sc-cdn.net
+    - https://community-lens.storage.googleapis.com
+    - https://lens-preview-storage.storage.googleapis.com
+    - https://lens-storage.storage.googleapis.com
+    - https://snapcodes.storage.googleapis.com
+    - https://storage.googleapis.com
+    - https://s3.amazonaws.com
+    - https://snap-storage.jaku.tv
+    - https://snapchatreverse.jaku.tv
+```
+
+</details>
+
+---
+
+<details>
+<summary>Show default config.yml file v3.2.1</summary>
 
 ## Default config.yml file v3.2.1
 ```yaml
@@ -63,7 +298,12 @@ storage:
     - https://snapchatreverse.jaku.tv
 ```
 
+</details>
+
 ---
+
+<details>
+<summary>Show default config.yml file v3.2.0</summary>
 
 ## Default config.yml file v3.2.0
 ```yaml
@@ -116,7 +356,12 @@ storage:
     - https://snapchatreverse.jaku.tv
 ```
 
+</details>
+
 ---
+
+<details>
+<summary>Show default config.yml file v3.1.0</summary>
 
 ## Default config.yml file v3.1.0
 ```yaml
@@ -135,4 +380,4 @@ storage:
     - https://snap-storage.jaku.tv
 ```
 
--- Still in Progress --
+</details>
