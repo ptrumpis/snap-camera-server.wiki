@@ -71,7 +71,7 @@ You must group your lenses together with the **Lens Scheduler**
 ![lens groups](https://github.com/user-attachments/assets/c6640e4f-247f-4b44-9ae1-006d6b9e1f78)
 
 You can create a **New Lens Group** and add multiple or single Lenses to them.  
-If your Lenses are not showing up for selection you have to put them in **Lens Folders** first (described in the next step 2.2).  
+If your Lenses are not showing up for selection you have to put them in **Lens Folders** first (described in the next step [2.2](#22-upload-lenses-for-camera-kit)).  
 After putting them in **Folders** you can add the folders under the **Lens Sources** tab.  
 
 ### 2.2 Upload Lenses for Camera Kit
