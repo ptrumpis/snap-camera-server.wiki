@@ -71,8 +71,13 @@ You must group your lenses together with the **Lens Scheduler**
 ![lens groups](https://github.com/user-attachments/assets/c6640e4f-247f-4b44-9ae1-006d6b9e1f78)
 
 You can create a **New Lens Group** and add multiple or single Lenses to them.  
-If your Lenses are not showing up for selection you might have to put them in **Lens Folders** first.  
+If your Lenses are not showing up for selection you have to put them in **Lens Folders** first (described in the next step 2.2).  
 After putting them in **Folders** you can add the folders under the **Lens Sources** tab.  
+
+### 2.2 Upload Lenses for Camera Kit
+To make your Lenses available under **Lens Scheduler** follow the official Snapchat Guide.
+
+[Upload Lenses for Camera Kit](https://developers.snap.com/camera-kit/ar-content/upload-lenses)
 
 ## 3. Using your grouped lenses with Snap Camera
 ### 3.1. Copy and paste the Lens Group ID
@@ -81,7 +86,7 @@ Clicking on any **Lens Group** will enable you to view and copy the **Lens Group
 
 ![lens-group-ids](https://github.com/user-attachments/assets/712469c9-9f25-45ca-ad93-f687d98b812c)
 
-If you set up the API Token in your .env file as described in 1.3  
-And started Snap Camera Server as described under 1.4  
+If you set up the API Token in your .env file as described in [1.3](#13-copy-and-pase-api-token)  
+And started Snap Camera Server as described under [1.4](#14-start-snap-camera-server-in-creator-mode)  
 You should now be able to paste the **Lens Group ID** into the search bar of your Snap Camera application.
 
