@@ -1,4 +1,4 @@
-# Lens Creator Guide
+# 🎨 Lens Creator Guide
 ## 1. Preparing Snap Camera Server 
 ### 1.1. Create Snap Developer Account
 1. Go to: https://my-lenses.snapchat.com/camera-kit
