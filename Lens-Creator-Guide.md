@@ -31,7 +31,7 @@ Your app will be created and you will be redirected to the overview page
 
 ![your-app](https://github.com/user-attachments/assets/aeb7342c-8519-4797-a62c-b0fe968ec3b3)
 
-### 1.3. Copy and paste API Token
+### 1.3. Copy and paste Staging API Token
 Now you need to copy your **Staging API Token**  
 
 ![copy-staging-token](https://github.com/user-attachments/assets/5169fdda-bd15-4c45-8398-43c933694856)
