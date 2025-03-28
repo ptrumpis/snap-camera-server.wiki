@@ -31,10 +31,10 @@ Your app will be created and you will be redirected to the overview page
 
 ![your-app](https://github.com/user-attachments/assets/aeb7342c-8519-4797-a62c-b0fe968ec3b3)
 
-### 1.3. Copy and pase API Token
-Now you need to copy your **API Token**  
+### 1.3. Copy and paste API Token
+Now you need to copy your **Staging API Token**  
 
-![copy-api-token](https://github.com/user-attachments/assets/ffde2dfb-dd45-4ae4-b0ac-d627553b99a8)
+![copy-staging-token](https://github.com/user-attachments/assets/5169fdda-bd15-4c45-8398-43c933694856)
 
 And paste the string to `BRIDGE_API_TOKEN` in your `.env` file  
 
@@ -49,7 +49,7 @@ And paste the string to `BRIDGE_API_TOKEN` in your `.env` file
 #
 # 1. Sign-in/Register
 # 2. Create a new 'Web App'
-# 3. Copy&Paste 'Production API Token' below
+# 3. Copy&Paste 'Staging API Token' below
 #
 BRIDGE_API_TOKEN=
 ```
