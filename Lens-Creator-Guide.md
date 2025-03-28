@@ -60,6 +60,28 @@ You can now start the Docker Server with:
 docker compose --profile creator up 
 ```
 
-This will load and start an additonal Docker container to import lenses from your Snapchat account.  
-You should run the command above only if you want to import new lenses.  
-Once you activate your lenses inside Snap Camera, they are fully imported.  
+This will load and start an additonal Docker container to import Lenses from your Snapchat account.  
+You should run the command above only if you want to import new Lenses .  
+Once you activate your Lenses inside Snap Camera, they are fully imported.  
+
+## 2. Organize your lenses in Groups
+### 2.1. Lens Scheduler
+You must group your lenses together with the **Lens Scheduler**
+
+![lens groups](https://github.com/user-attachments/assets/c6640e4f-247f-4b44-9ae1-006d6b9e1f78)
+
+You can create a **New Lens Group** and add multiple or single Lenses to them.  
+If your Lenses are not showing up for selection you might have to put them in **Lens Folders** first.  
+After putting them in **Folders** you can add the folders under the **Lens Sources** tab.  
+
+## 3. Using your grouped lenses with Snap Camera
+### 3.1. Copy and paste the Lens Group ID
+
+Clicking on any **Lens Group** will enable you to view and copy the **Lens Group ID**
+
+![lens-group-ids](https://github.com/user-attachments/assets/712469c9-9f25-45ca-ad93-f687d98b812c)
+
+If you set up the API Token in your .env file as described in 1.3  
+And started Snap Camera Server as described under 1.4  
+You should now be able to paste the **Lens Group ID** into the search bar of your Snap Camera application.
+
