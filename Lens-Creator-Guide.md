@@ -77,17 +77,16 @@ You can now start the Docker Server with:
 docker compose --profile creator up 
 ```
 
-This will load and start an additional Docker container `camera-kit-bridge` to import Lenses from your Snapchat account.  
-You should run the command above only if you want to import new Lenses.  
+This will load and start an additional Docker container `camera-kit-bridge` to import Lenses from your Snapchat account.   
 
 Searching for Lens Group ID's is not possible if the `camera-kit-bridge` container is not running.
 
 Once you activate your Lenses inside Snap Camera, they are fully imported.  
 You can search them regulary by name, ID or URL after activation.  
 
-If you want to use Creator Mode again, you can start the `camera-kit-bridge` container from Docker Desktop.
+If you want to use Creator Mode again, you can start the `camera-kit-bridge` container from Docker Desktop or re-run the command.
 
-#### 1.4.1 Activating Creator Mode automatically everytime you start Snap Camera Server (Optional)
+### 1.5 Activating Creator Mode automatically everytime you start Snap Camera Server (Optional)
 
 You can rename the file [docker-compose.override.creator.yml](https://github.com/ptrumpis/snap-camera-server/blob/main/docker-compose.override.creator.yml) to `docker-compose.override.yml` (removing the .creator part).
 
