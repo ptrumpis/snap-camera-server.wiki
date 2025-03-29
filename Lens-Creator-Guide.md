@@ -131,6 +131,7 @@ If a Lens is created in a version that is not compatible with the version of Cam
 ## 📑 4. Usefull resources
 The following information may be useful, especially if you are having problems
 
+- [Build Lenses in Lens Studio](https://developers.snap.com/camera-kit/ar-content/build-lenses)
 - [Upload Lenses for Camera Kit](https://developers.snap.com/camera-kit/ar-content/upload-lenses)
 - [Manage Lenses for Camera Kit](https://developers.snap.com/camera-kit/ar-content/lens-scheduler)
 - [Lens Studio Compatibility](https://developers.snap.com/camera-kit/ar-content/lens-studio-compatibility)
