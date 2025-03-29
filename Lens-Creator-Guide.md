@@ -1,16 +1,18 @@
 # 🎨 Lens Creator Guide
 This document will guide you through the process of importing Lenses from Lens Studio to your Snap Camera Server.
 
-## Important
+## ⚠️ Important
 Please note that some filters are not compatible with Snap Camera.  
-Compatibility depends heavily on the Lens Studio version and the lens features used.
+Compatibility depends heavily on the Lens Studio version and the lens features used.  
+
+`If a Lens is created in a version that is not compatible with the version of Camera Kit SDK being used, the Lens will not appear in the app!`
 
 You can find an overview of incompatible features here:  
 [Lens Studio Compatibility](https://developers.snap.com/camera-kit/ar-content/lens-studio-compatibility)
 
 The safest version that is known to always work is Lens Studio 4.36.
 
-## 1. Preparing Snap Camera Server 
+## 🛠️ 1. Preparing Snap Camera Server 
 ### 1.1. Create Snap Developer Account
 1. Go to: https://my-lenses.snapchat.com/camera-kit
 2. Log-in or Sign-up for a new developer account  
@@ -86,21 +88,21 @@ You can search them regulary by name, ID or URL after activation.
 
 If you want to use Creator Mode again, you can start the `camera-kit-bridge` container from Docker Desktop or re-run the command.
 
-### 1.5 Activating Creator Mode automatically everytime you start Snap Camera Server (Optional)
-
+### 1.5 Permanently activate Creator Mode (Optional)
 You can rename the file [docker-compose.override.creator.yml](https://github.com/ptrumpis/snap-camera-server/blob/main/docker-compose.override.creator.yml) to `docker-compose.override.yml` (removing the .creator part).
 
 This will make `camera-kit-bridge` start automatically everytime the Server is started either by you or by auto config tools.  
 
-## 2. Organize your lenses in Groups
+## 🗂️ 2. Organize your lenses in Groups
 ### 2.1. Lens Scheduler
 You must group your lenses together with the **[Lens Scheduler](https://my-lenses.snapchat.com/camera-kit/lens-scheduler)**
 
 ![lens groups](https://github.com/user-attachments/assets/c6640e4f-247f-4b44-9ae1-006d6b9e1f78)
 
-You can create a **New Lens Group** and add multiple or single Lenses to them.  
-If your Lenses are not showing up for selection you have to put them in **Lens Folders** first (see the next step [2.2](#22-upload-lenses-for-camera-kit)).  
-After putting them in **Folders** you can add the folders under the **Lens Sources** tab.  
+You can create a **[New Lens Group](https://my-lenses.snapchat.com/camera-kit/lens-scheduler/groups)** and add multiple or single Lenses to them.  
+If your Lenses are not showing up for selection you have to put them in **[Lens Folders](https://my-lenses.snapchat.com/lens-folders)** first (see the next step [2.2](#22-upload-lenses-for-camera-kit)).  
+
+After putting them in **[Lens Folders](https://my-lenses.snapchat.com/lens-folders)** you can add the folders under the **[Lens Sources](https://my-lenses.snapchat.com/camera-kit/lens-scheduler/sources)** tab.  
 
 You can follow the official Snapchat Guide for more detailed Information  
 [Manage Lenses for Camera Kit](https://developers.snap.com/camera-kit/ar-content/lens-scheduler)
@@ -110,7 +112,7 @@ To make your Lenses available under **Lens Scheduler** follow the official Snapc
 
 [Upload Lenses for Camera Kit](https://developers.snap.com/camera-kit/ar-content/upload-lenses)
 
-## 3. Using your grouped lenses with Snap Camera
+## 🎭 3. Using your grouped lenses with Snap Camera
 ### 3.1. Copy & Paste the Lens Group ID
 Clicking on any **Lens Group** will enable you to view and copy the **Lens Group ID**
 
@@ -123,14 +125,17 @@ Your lenses should show up after a short moment.
 Activate your Lenses to make them persistent in your Server.  
 Once activated you can search them regulary by name, ID or URL.  
 
-## 4. Usefull resources
+**⚠️ Note:**  
+If a Lens is created in a version that is not compatible with the version of Camera Kit SDK being used, the Lens will not appear in the app!
+
+## 📑 4. Usefull resources
 The following information may be useful, especially if you are having problems
 
 - [Upload Lenses for Camera Kit](https://developers.snap.com/camera-kit/ar-content/upload-lenses)
 - [Manage Lenses for Camera Kit](https://developers.snap.com/camera-kit/ar-content/lens-scheduler)
 - [Lens Studio Compatibility](https://developers.snap.com/camera-kit/ar-content/lens-studio-compatibility)
 
-## 5. Finally
+## 👨‍💻 5. Finally
 If you made it this far, you can consider yourself a ...
 
 ![hackerman](https://github.com/user-attachments/assets/4c798833-203b-4b03-b4a9-cda4f4101be5)
