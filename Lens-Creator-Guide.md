@@ -1,4 +1,15 @@
 # 🎨 Lens Creator Guide
+This document will guide you through the process of importing Lenses from Lens Studio to your Snap Camera Server.
+
+## Important
+Please note that some filters are not compatible with Snap Camera.  
+Compatibility depends heavily on the Lens Studio version and the lens features used.
+
+You can find an overview of incompatible features here:  
+[Lens Studio Compatibility](https://developers.snap.com/camera-kit/ar-content/lens-studio-compatibility)
+
+The safest version that is known to always work is Lens Studio 4.36.
+
 ## 1. Preparing Snap Camera Server 
 ### 1.1. Create Snap Developer Account
 1. Go to: https://my-lenses.snapchat.com/camera-kit
@@ -7,7 +18,7 @@
 ![login](https://github.com/user-attachments/assets/4da8117b-68f8-4c6d-b60d-7ddc6e2c3b32)
 
 ### 1.2. Create a new Web App
-1. Navigate to the **Apps** section
+1. Navigate to the **[Apps](https://my-lenses.snapchat.com/camera-kit/apps)** section
 2. Click on the **Enable App** button  
 
 ![apps](https://github.com/user-attachments/assets/f32ee22c-8268-4aa2-8283-2ce2231daa05)
@@ -54,19 +65,37 @@ And paste the string to `BRIDGE_API_TOKEN` in your `.env` file
 BRIDGE_API_TOKEN=
 ```
 
+It should look something like this:  
+```.env
+BRIDGE_API_TOKEN=ceChH4Jc8Bwy7iQAM1tafzdPJs0RwhTmkLU9XXfrhvjMt6ydM7EgR6OzoAk604zRyjyq6BriXupzbMts3eppTUr1yBYLA8ReoJPH
+```
+_Note: It's just a random string example not an actual API Token!_
+
 ### 1.4. Start Snap Camera Server in Creator Mode
 You can now start the Docker Server with:  
 ```shell
 docker compose --profile creator up 
 ```
 
-This will load and start an additonal Docker container to import Lenses from your Snapchat account.  
-You should run the command above only if you want to import new Lenses .  
+This will load and start an additional Docker container `camera-kit-bridge` to import Lenses from your Snapchat account.  
+You should run the command above only if you want to import new Lenses.  
+
+Searching for Lens Group ID's is not possible if the `camera-kit-bridge` container is not running.
+
 Once you activate your Lenses inside Snap Camera, they are fully imported.  
+You can search them regulary by name, ID or URL after activation.  
+
+If you want to use Creator Mode again, you can start the `camera-kit-bridge` container from Docker Desktop.
+
+#### 1.4.1 Activating Creator Mode automatically everytime you start Snap Camera Server (Optional)
+
+You can rename the file [docker-compose.override.creator.yml](https://github.com/ptrumpis/snap-camera-server/blob/main/docker-compose.override.creator.yml) to `docker-compose.override.yml` (removing the .creator part).
+
+This will make `camera-kit-bridge` start automatically everytime the Server is started either by you or by auto config tools.  
 
 ## 2. Organize your lenses in Groups
 ### 2.1. Lens Scheduler
-You must group your lenses together with the **Lens Scheduler**
+You must group your lenses together with the **[Lens Scheduler](https://my-lenses.snapchat.com/camera-kit/lens-scheduler)**
 
 ![lens groups](https://github.com/user-attachments/assets/c6640e4f-247f-4b44-9ae1-006d6b9e1f78)
 
@@ -74,19 +103,35 @@ You can create a **New Lens Group** and add multiple or single Lenses to them.
 If your Lenses are not showing up for selection you have to put them in **Lens Folders** first (see the next step [2.2](#22-upload-lenses-for-camera-kit)).  
 After putting them in **Folders** you can add the folders under the **Lens Sources** tab.  
 
+You can follow the official Snapchat Guide for more detailed Information  
+[Manage Lenses for Camera Kit](https://developers.snap.com/camera-kit/ar-content/lens-scheduler)
+
 ### 2.2 Upload Lenses for Camera Kit
 To make your Lenses available under **Lens Scheduler** follow the official Snapchat Guide.
 
 [Upload Lenses for Camera Kit](https://developers.snap.com/camera-kit/ar-content/upload-lenses)
 
 ## 3. Using your grouped lenses with Snap Camera
-### 3.1. Copy and paste the Lens Group ID
-
+### 3.1. Copy & Paste the Lens Group ID
 Clicking on any **Lens Group** will enable you to view and copy the **Lens Group ID**
 
 ![lens-group-ids](https://github.com/user-attachments/assets/712469c9-9f25-45ca-ad93-f687d98b812c)
 
-If you set up the API Token in your .env file as described in [1.3](#13-copy-and-paste-api-token)  
-And started Snap Camera Server as described under [1.4](#14-start-snap-camera-server-in-creator-mode)  
+### 3.2 Activate your Lenses inside Snap Camera
 You should now be able to paste the **Lens Group ID** into the search bar of your Snap Camera application.
+Your lenses should show up after a short moment.  
 
+Activate your Lenses to make them persistent in your Server.  
+Once activated you can search them regulary by name, ID or URL.  
+
+## 4. Usefull resources
+The following information may be useful, especially if you are having problems
+
+- [Upload Lenses for Camera Kit](https://developers.snap.com/camera-kit/ar-content/upload-lenses)
+- [Manage Lenses for Camera Kit](https://developers.snap.com/camera-kit/ar-content/lens-scheduler)
+- [Lens Studio Compatibility](https://developers.snap.com/camera-kit/ar-content/lens-studio-compatibility)
+
+## 5. Finally
+If you made it this far, you can consider yourself a ...
+
+![hackerman](https://github.com/user-attachments/assets/4c798833-203b-4b03-b4a9-cda4f4101be5)
