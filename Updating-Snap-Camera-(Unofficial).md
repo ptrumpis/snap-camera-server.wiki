@@ -1,5 +1,6 @@
 ## Why an unoffical update
-Since Snap Camera was retired on January 25, 2023, we have to manually update it to use the latest Snap Lenses. Otherwise new Snap Lenses created with the latest Lens Studio application will not work.
+Since Snap Camera was retired on January 25, 2023, we have to manually update it to use the latest Snap Lenses.  
+Otherwise new Snap Lenses created with the latest Lens Studio application will not work.
 
 About Lens Studio
 
